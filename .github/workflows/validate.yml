@@ -1,0 +1,45 @@
+name: Validate Skills
+
+on:
+  pull_request:
+    paths:
+      - "skills/**"
+      - "templates/**"
+      - "tests/**"
+      - "scripts/validate-skills.py"
+      - ".claude-plugin/**"
+      - ".codex-plugin/**"
+      - ".github/workflows/**"
+      - "README.md"
+      - "CONTRIBUTING.md"
+      - "LICENSE"
+  push:
+    branches: [main]
+    paths:
+      - "skills/**"
+      - "templates/**"
+      - "tests/**"
+      - "scripts/validate-skills.py"
+      - ".claude-plugin/**"
+      - ".codex-plugin/**"
+      - ".github/workflows/**"
+      - "README.md"
+      - "CONTRIBUTING.md"
+      - "LICENSE"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate skills
+        run: python3 scripts/validate-skills.py
+
+      - name: Skill count summary
+        run: |
+          count=$(find skills -mindepth 2 -maxdepth 2 -name "SKILL.md" | wc -l | tr -d ' ')
+          echo "Total skills: $count"
+          find skills -mindepth 2 -maxdepth 2 -name "SKILL.md" | sort | sed 's|skills/||;s|/SKILL.md||' | while read name; do
+            echo "  - $name"
+          done

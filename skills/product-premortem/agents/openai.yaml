@@ -1,0 +1,6 @@
+interface:
+  display_name: "Product Premortem"
+  short_description: "Stress-test product and business plans"
+  default_prompt: "Use $product-premortem to stress-test this product or business plan before committing."
+policy:
+  allow_implicit_invocation: false

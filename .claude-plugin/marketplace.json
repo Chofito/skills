@@ -1,0 +1,11 @@
+{
+  "name": "personal-skills",
+  "description": "Personal Agent Skills template and skill collection for Claude and Codex.",
+  "plugins": [
+    {
+      "name": "personal-skills",
+      "description": "Reusable personal skills, templates, and validation conventions.",
+      "source": "."
+    }
+  ]
+}

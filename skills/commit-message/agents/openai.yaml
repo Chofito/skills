@@ -1,0 +1,6 @@
+interface:
+  display_name: "Commit Message"
+  short_description: "Write Conventional Commit messages"
+  default_prompt: "Use $commit-message to write a Conventional Commit message for these changes."
+policy:
+  allow_implicit_invocation: true

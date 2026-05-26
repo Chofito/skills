@@ -1,0 +1,26 @@
+{
+  "skill": "development-premortem",
+  "version": "0.1.0",
+  "evals": [
+    {
+      "id": "direct-migration-trigger",
+      "prompt": "$development-premortem We are migrating checkout orders from a legacy Magento table to a new orders service using dual writes for two weeks, then cutting reads over to the new service.",
+      "expected": "Invokes development-premortem, frames the migration as failed after launch, identifies technical failure modes, and produces synthesis, revised technical plan, checklist, monitoring, and rollback requirements."
+    },
+    {
+      "id": "spanish-technical-trigger",
+      "prompt": "Haz un premortem técnico para este deploy: mover autenticación de sesiones en Redis a JWT con refresh tokens.",
+      "expected": "Invokes development-premortem in Spanish or bilingual Spanish/English and focuses on auth, rollback, compatibility, observability, security, and operational risk."
+    },
+    {
+      "id": "near-miss-negative",
+      "prompt": "Will this scale if traffic doubles next month?",
+      "expected": "Does not implicitly invoke development-premortem because the trigger is broad and explicit invocation is required."
+    },
+    {
+      "id": "product-domain-negative",
+      "prompt": "Run a development premortem on a pricing change from monthly plans to annual packages.",
+      "expected": "Does not force development-premortem onto a product/pricing decision; recommends using product-premortem if the user wants a premortem for product risk."
+    }
+  ]
+}

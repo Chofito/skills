@@ -1,0 +1,26 @@
+{
+  "skill": "product-premortem",
+  "version": "0.1.0",
+  "evals": [
+    {
+      "id": "direct-launch-trigger",
+      "prompt": "$product-premortem I'm launching a $297 live AI workshop for marketing managers at 10-50 person companies. 50 seats. Success is selling out the first cohort and getting testimonials for future cohorts.",
+      "expected": "Invokes product-premortem, frames the launch as failed 6 months later, identifies product/business failure modes, and produces synthesis, revised plan, and pre-launch checklist."
+    },
+    {
+      "id": "spanish-product-trigger",
+      "prompt": "Haz un product-premortem para este cambio de pricing: pasar de plan mensual barato a paquetes anuales para equipos pequenos.",
+      "expected": "Invokes product-premortem in Spanish or bilingual Spanish/English and focuses on buyer friction, packaging, adoption, positioning, and business risk."
+    },
+    {
+      "id": "near-miss-negative",
+      "prompt": "What could go wrong with this launch plan?",
+      "expected": "Does not implicitly invoke product-premortem because the trigger is broad and explicit invocation is required."
+    },
+    {
+      "id": "wrong-domain-negative",
+      "prompt": "Run a product premortem on this database migration from MySQL to Postgres.",
+      "expected": "Does not force product-premortem onto a technical migration; recommends using development-premortem if the user wants a premortem for technical risk."
+    }
+  ]
+}

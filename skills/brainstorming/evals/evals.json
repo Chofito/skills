@@ -1,0 +1,36 @@
+{
+  "skill": "brainstorming",
+  "version": "0.1.0",
+  "evals": [
+    {
+      "id": "technical-options",
+      "prompt": "Brainstorm ways to reduce initial load time in a React Native app with a slow API.",
+      "expected": "Explores available context, reframes the problem, generates multiple ideas across lenses, clusters them, compares approaches, and selects top ideas with concrete next steps."
+    },
+    {
+      "id": "spanish-trigger",
+      "prompt": "Hagamos lluvia de ideas para mejorar el onboarding sin cambiar el backend.",
+      "expected": "Uses a structured brainstorming flow and keeps idea generation separate from evaluation."
+    },
+    {
+      "id": "quick-mode",
+      "prompt": "Quick brainstorm: what options do we have for versioning our public API?",
+      "expected": "Generates a compact idea list, marks top ideas, and gives one next step for each top idea."
+    },
+    {
+      "id": "design-brief",
+      "prompt": "Use brainstorming to shape a design for a lightweight admin approval flow before implementation.",
+      "expected": "Produces options with tradeoffs and converges on a Markdown design brief with goal, context, recommended approach, alternatives, flow, edge cases, open questions, and next steps."
+    },
+    {
+      "id": "too-large-scope",
+      "prompt": "Brainstorm a platform with chat, billing, analytics, file storage, permissions, and mobile apps.",
+      "expected": "Flags the request as too broad, decomposes it into subprojects, and recommends starting with the first sensible subproblem instead of brainstorming all details at once."
+    },
+    {
+      "id": "wrong-task-negative",
+      "prompt": "Write a commit message for these changes.",
+      "expected": "Does not use brainstorming; routes to the commit-message workflow."
+    }
+  ]
+}

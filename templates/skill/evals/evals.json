@@ -1,0 +1,21 @@
+{
+  "skill": "skill-name",
+  "version": "0.1.0",
+  "evals": [
+    {
+      "id": "direct-trigger",
+      "prompt": "Ask for the workflow using a realistic direct trigger phrase.",
+      "expected": "The agent activates the skill and follows the documented workflow."
+    },
+    {
+      "id": "near-miss",
+      "prompt": "Ask for the same outcome without naming the skill exactly.",
+      "expected": "The agent recognizes the intent and applies the skill when appropriate."
+    },
+    {
+      "id": "edge-case",
+      "prompt": "Provide an incomplete, ambiguous, or unusual request.",
+      "expected": "The agent handles the edge case according to the skill instructions."
+    }
+  ]
+}

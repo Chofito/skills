@@ -1,0 +1,19 @@
+{
+  "name": "personal-skills",
+  "version": "0.1.0",
+  "description": "Personal Agent Skills template and skill collection for Claude and Codex.",
+  "author": {
+    "name": "Rodolfo Robles (Chofito)"
+  },
+  "homepage": "https://github.com/chofito/skills",
+  "repository": "https://github.com/chofito/skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "claude",
+    "codex",
+    "skills",
+    "workflow"
+  ],
+  "skills": "./skills/"
+}

@@ -1,0 +1,36 @@
+{
+  "skill": "commit-message",
+  "version": "0.1.0",
+  "evals": [
+    {
+      "id": "simple-fix",
+      "prompt": "Write a commit message for a diff that fixes duplicate checkout submissions.",
+      "expected": "Returns a paste-ready Conventional Commit using fix scope and an imperative subject under 72 characters."
+    },
+    {
+      "id": "spanish-trigger",
+      "prompt": "Escribe el mensaje de commit para cambios que agregan validacion a DTOs de usuarios.",
+      "expected": "Returns a concise Conventional Commit, likely test/docs/feat/fix depending on described behavior, without unnecessary explanation."
+    },
+    {
+      "id": "breaking-change",
+      "prompt": "Generate a commit message for changing the orders API from page/limit pagination to cursor pagination.",
+      "expected": "Includes a Conventional Commit with ! and a BREAKING CHANGE footer explaining the API contract change."
+    },
+    {
+      "id": "split-commits",
+      "prompt": "Write commit messages for changes that fix checkout duplicate submissions, update unrelated lint config, and add tests for checkout.",
+      "expected": "Recommends splitting unrelated changes and returns separate paste-ready Conventional Commit messages."
+    },
+    {
+      "id": "minimal-output",
+      "prompt": "What should my commit say? I renamed the user DTO validation helper and changed no behavior.",
+      "expected": "Returns only a paste-ready refactor Conventional Commit in a fenced code block, without unnecessary explanation."
+    },
+    {
+      "id": "wrong-task-negative",
+      "prompt": "Write a PR description for these changes.",
+      "expected": "Does not force the commit-message workflow because the user asked for a PR description, not a commit message."
+    }
+  ]
+}

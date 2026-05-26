@@ -1,0 +1,37 @@
+{
+  "name": "personal-skills",
+  "version": "0.1.0",
+  "description": "Personal Agent Skills template and skill collection for Claude and Codex.",
+  "author": {
+    "name": "Rodolfo Robles (Chofito)"
+  },
+  "homepage": "https://github.com/chofito/skills",
+  "repository": "https://github.com/chofito/skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "claude",
+    "codex",
+    "skills",
+    "workflow"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Personal Skills",
+    "shortDescription": "Reusable personal skills for Claude and Codex",
+    "longDescription": "A personal Agent Skills collection with shared skills, Codex metadata, Claude plugin support, and manual validation/eval conventions.",
+    "developerName": "Rodolfo Robles (Chofito)",
+    "category": "Coding",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use my personal skills for this task.",
+      "Help me create or refine a skill in this repository."
+    ],
+    "websiteURL": "https://github.com/chofito/skills",
+    "brandColor": "#2563EB",
+    "screenshots": []
+  }
+}

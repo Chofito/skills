@@ -1,0 +1,6 @@
+interface:
+  display_name: "Development Premortem"
+  short_description: "Stress-test technical plans before build"
+  default_prompt: "Use $development-premortem to stress-test this technical plan before build or deployment."
+policy:
+  allow_implicit_invocation: false
