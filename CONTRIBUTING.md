@@ -1,8 +1,8 @@
 # Contributing
 
 This repo is a personal Agent Skills template. Contributions should keep the
-skills portable across Claude and Codex while staying close to the Agent Skills
-spec.
+skills portable across Claude and Codex while staying close to the [Agent Skills
+spec](https://agentskills.io/specification).
 
 ## Contribution Flow
 
@@ -71,6 +71,19 @@ Use optional folders intentionally:
 
 `scripts/` is optional in the Agent Skills spec. Do not add a skill-level
 `scripts/` folder unless that skill needs executable helpers.
+
+## Spec vs Repo Extensions
+
+The Agent Skills spec requires only `SKILL.md` with `name` and `description`
+frontmatter. Everything else in this repo is a project-level convention, not
+a spec requirement:
+
+- `agents/openai.yaml` — Codex platform metadata
+- `evals/evals.json` — manual eval definitions
+- `.claude-plugin/`, `.codex-plugin/` — platform plugin manifests
+- `scripts/validate-skills.py` — local structural validation
+
+These extensions are optional when copying skills to other clients.
 
 ## Tests And Evals
 

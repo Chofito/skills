@@ -33,7 +33,7 @@ Rules:
 - Use lowercase `type`.
 - Use an optional lowercase scope in parentheses: `fix(checkout): ...`.
 - Use `!` only for breaking changes: `feat(api)!: change pagination contract`.
-- Keep the subject under 72 characters when possible.
+- Keep the subject under 50 characters; 72 is the hard maximum.
 - Use imperative mood: `add`, `fix`, `remove`, `update`; not `added`, `fixed`, `updates`.
 - Do not end the subject with a period.
 

@@ -96,6 +96,11 @@ python3 scripts/validate-skills.py
 
 See `tests/README.md` for eval workflow guidance.
 
+## Using As Template
+
+See `TEMPLATE.md` for a checklist of files to update when forking this repo
+as a starting point for a new skills collection.
+
 ## License
 
 MIT. See `LICENSE`.

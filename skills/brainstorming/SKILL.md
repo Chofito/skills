@@ -84,7 +84,7 @@ If the frame, audience, success criteria, or hard constraints are missing and ca
 
 ### Phase 3: Diverge Without Judgment
 
-Generate 10-15 ideas unless the user asks for quick mode. Keep each idea to one sentence and do not score, rank, or critique yet.
+Generate at least 6 ideas unless the user asks for quick mode. Keep each idea to one sentence and do not score, rank, or critique yet. Quality over quantity — stop when you run out of meaningfully different ideas, not when you hit a number.
 
 Use these lenses:
 
