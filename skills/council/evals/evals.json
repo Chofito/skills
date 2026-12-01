@@ -1,0 +1,26 @@
+{
+  "skill": "council",
+  "version": "0.1.0",
+  "evals": [
+    {
+      "id": "configured-members",
+      "prompt": "council: review the changes on this branch.",
+      "expected": "Starts one read-only delegate per member in the Council members table, using each row's T3 account, model and effort, then summarizes findings with a score out of 10 per delegate."
+    },
+    {
+      "id": "override-members",
+      "prompt": "Pásalo por el consejo con Opus 5.5 high, Neon medium y Sol 6.2 high.",
+      "expected": "Uses the three named members for this run instead of the table, maps each to a model id from orchestrator_capabilities and states which ids it chose."
+    },
+    {
+      "id": "unavailable-member",
+      "prompt": "council review this PR, include Grok as a member.",
+      "expected": "Does not substitute another model; runs the other members, records `no score` for Grok, and opens the reply with a warning naming the member, its account and model, and why it was unavailable."
+    },
+    {
+      "id": "pr-score-table",
+      "prompt": "council review my open PR and iterate until everyone is happy.",
+      "expected": "Runs rounds, fixes agreed findings, and edits the PR description with a Council review table listing each member's score per round, writing `no score` where none was given."
+    }
+  ]
+}

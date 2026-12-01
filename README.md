@@ -13,6 +13,7 @@ the Agent Skills format internally: a directory with `SKILL.md`, optional
 | --- | --- |
 | `brainstorming` | Exploring options, tradeoffs, and Markdown design briefs before choosing an approach. |
 | `commit-message` | Writing paste-ready Conventional Commit messages from a diff or change summary. |
+| `council` | Getting a review or feedback from a configurable council of models (T3 account, model and effort per member). |
 | `development-premortem` | Stress-testing technical plans before build, deploy, migration, or rollout. |
 | `product-premortem` | Stress-testing product, launch, pricing, positioning, or strategy decisions. |
 
@@ -100,6 +101,16 @@ See `tests/README.md` for eval workflow guidance.
 
 See `TEMPLATE.md` for a checklist of files to update when forking this repo
 as a starting point for a new skills collection.
+
+## Credits
+
+`council` is adapted from the
+[`council` skill](https://github.com/t3dotgg/tstack/blob/main/skills/council/SKILL.md)
+in [t3dotgg/tstack](https://github.com/t3dotgg/tstack) by Theo
+([@t3dotgg](https://github.com/t3dotgg)), released under the MIT License. This
+version replaces the fixed council with a user-configurable table of members
+(T3 account, model and effort) and keeps going when a member is unavailable.
+All credit for the original workflow goes to its author.
 
 ## License
 
